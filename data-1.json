@@ -1,0 +1,22 @@
+{
+    "telemetry": [
+        {
+            "id": "sensor-A1",
+            "time": "2025-11-05T08:00:00Z",
+            "metrics": {
+                "temp": 72.5,
+                "vibration": 0.02,
+                "status": "active"
+            }
+        },
+        {
+            "id": "sensor-A2",
+            "time": "2025-11-05T08:05:00Z",
+            "metrics": {
+                "temp": 70.1,
+                "vibration": 0.03,
+                "status": "idle"
+            }
+        }
+    ]
+}

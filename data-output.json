@@ -1,0 +1,30 @@
+[
+    {
+        "deviceId": "sensor-A1",
+        "timestamp": "2025-11-05T08:00:00Z",
+        "temperature": 72.5,
+        "vibration": 0.02,
+        "status": "active"
+    },
+    {
+        "deviceId": "sensor-A2",
+        "timestamp": "2025-11-05T08:05:00Z",
+        "temperature": 70.1,
+        "vibration": 0.03,
+        "status": "idle"
+    },
+    {
+        "deviceId": "machine-B1",
+        "timestamp": "2025-11-05T08:10:00Z",
+        "temperature": 75.0,
+        "vibration": 0.04,
+        "status": "active"
+    },
+    {
+        "deviceId": "machine-B2",
+        "timestamp": "2025-11-05T08:15:00Z",
+        "temperature": 69.5,
+        "vibration": 0.01,
+        "status": "maintenance"
+    }
+]

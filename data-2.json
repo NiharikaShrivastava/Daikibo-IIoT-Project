@@ -1,0 +1,22 @@
+{
+    "devices": [
+        {
+            "device": "machine-B1",
+            "timestamp": "2025-11-05T08:10:00Z",
+            "readings": {
+                "temperature": 75.0,
+                "vibrationLevel": 0.04,
+                "machineState": "active"
+            }
+        },
+        {
+            "device": "machine-B2",
+            "timestamp": "2025-11-05T08:15:00Z",
+            "readings": {
+                "temperature": 69.5,
+                "vibrationLevel": 0.01,
+                "machineState": "maintenance"
+            }
+        }
+    ]
+}
